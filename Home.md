@@ -6,4 +6,8 @@
 
 ## Make some requests 
 
-figure.
+```
+figure.portraits.getAllPublic({ query: { first: 2 } }, function(err, res) {
+  console.log(res)
+})
+```
