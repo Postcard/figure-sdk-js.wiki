@@ -8,19 +8,19 @@
 
 
 ```
-List last two public portraits
+/** List last two public portraits **/ 
 figure.portraits.getAllPublic({ query: { last: 2 } }, function(err, res) {
   console.log(res.data)
 })
 
 
-Get the portrait associated to code `9D646`
+/** Get the portrait associated to code `9D646` **/ 
 figure.portraits.get("9D646", function(err, portrait) {
   console.log(portrait)
 })
 
 
-Publish the portrait associated to code `9D646` 
+/** Publish the portrait associated to code `9D646` **/
 figure.portraits.edit("9D646", { data: { public: true } },function(err, portrait) {
   console.log(portrait)
 })
