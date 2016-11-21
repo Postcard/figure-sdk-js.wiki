@@ -30,3 +30,5 @@ figure.portraits.edit("9D646", { data: { public: true } },function(err, portrait
 ## Documentation
 Full documentation is available at [https://figuredevices.com/docs/api](https://figuredevices.com/docs/api)
 
+### Support
+Join our gitter room: https://gitter.im/figuredevices 
