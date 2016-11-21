@@ -6,8 +6,27 @@
 
 ## Make some requests 
 
+List last two public portraits
 ```
-figure.portraits.getAllPublic({ query: { first: 2 } }, function(err, res) {
-  console.log(res)
+figure.portraits.getAllPublic({ query: { last: 2 } }, function(err, res) {
+  console.log(res.data)
 })
 ```
+
+Get the portrait associated to code 9D646
+```
+figure.portraits.get("9D646", function(err, portrait) {
+  console.log(portrait)
+})
+```
+
+Publish the portrait associated to code 9D646 
+```
+figure.portraits.edit("9D646", { data: { public: true } },function(err, portrait) {
+  console.log(portrait)
+})
+```
+
+## Documentation
+Full documentation is available at `https://figuredevices.com/docs/api`
+
